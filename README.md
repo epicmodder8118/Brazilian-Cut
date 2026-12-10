@@ -22,8 +22,6 @@
 
 **[Baixar Brazilian Cut 1.0.0](https://github.com/epicmodder8118/Brazilian-Cut/releases/tag/1.0.0)**
 
-O arquivo compactado também está disponível neste repositório: [paper-mario-ttyd-ptbr.tar.gz](paper-mario-ttyd-ptbr.tar.gz).
-
 ## 🧩 Sobre o projeto
 
 Brazilian Cut é o port para **Paper Cut (PC)** da tradução brasileira de *Paper Mario: The Thousand-Year Door* originalmente feita por **SBrazgamer**.
@@ -50,7 +48,7 @@ O pacote contém os arquivos de modificação da tradução (incluindo textos, f
 ## 🚀 Instalação
 
 1. Instale e abra o Paper Cut com uma cópia compatível do jogo.
-2. Baixe o pacote do Brazilian Cut e extraia o arquivo `.tar.gz`.
+2. Baixe o pacote do Brazilian Cut e extraia o arquivo `.zip`.
 3. Dentro da pasta extraída, localize a pasta do mod — aquela que contém `mod.json` e `overlay/`.
 4. No Paper Cut, abra a aba **Mods** e arraste essa pasta para a janela do programa. Também é possível abrir a pasta de mods e copiar o diretório do mod para lá.
 5. Ative o Brazilian Cut no gerenciador de mods e inicie o jogo.
